@@ -1,0 +1,6 @@
+{
+  "name": "ComptaPro",
+  "description": "Application web autonome de comptabilité d'entreprise en français (devis, factures, avoirs, transactions, TVA, rapprochement bancaire et rapports).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
